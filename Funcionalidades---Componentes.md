@@ -8,4 +8,4 @@ Con el objetivo de facilitar la búsqueda de cuales son las funcionalidades del 
 3.2. Visualización de la carretera.  
 3.3. Cambio de carretera.  
 
-5. Barra de progreso
+5. [Barra de progreso](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Barra-de-progreso)  
