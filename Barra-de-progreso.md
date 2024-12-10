@@ -8,8 +8,8 @@ Todo ello esta integrado en una entidad TOP llamada Progreso_LED.
 
 ## Display_LED
 Recibe el numero de LEDs a encender y devuelve un vector de 1s y 0s para encenderlos LED.
-> Entradas y salidas.___
-> RESET_N: in Reset asincrono activo a nivel bajo.
-> CLK: in Reloj del sistema, nivel display --> velocidad media (200Hz).
-> N_LED: in numero de leds a encender.
-> LEDs: out vector donde se indican el numero de leds a encender.
+> Entradas y salidas.  
+RESET_N: in Reset asincrono activo a nivel bajo.
+CLK: in Reloj del sistema, nivel display --> velocidad media (200Hz).
+N_LED: in numero de leds a encender.
+LEDs: out vector donde se indican el numero de leds a encender.
