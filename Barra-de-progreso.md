@@ -1,7 +1,7 @@
 # Barra de progreso con LEDs
 A medida que el jugador avanza en la carretera se indicará su progreso mediante los dieciseis LED de la FPGA. El indicador comenzará a la izquierda al comienzo de la ronda y se actualizará con la transición de la carretera.
 
-#Estructra
+# Estructra
 La funcionalidad de la barra de progreso esta dividida en dos entidades, Logica_LED que es la encargada de transformar el nivel actual al número de LEDs a encender, y Display_LED, encargada de iluminar los LEDs desde el inicio hasta el actual.
 
 Todo ello esta integrado en una entidad TOP llamada Progreso_LED.
