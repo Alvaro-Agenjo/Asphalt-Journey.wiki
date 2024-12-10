@@ -1,0 +1,11 @@
+Con el objetivo de facilitar la búsqueda de cuales son las funcionalidades del juego y cómo se han implementado se añade a continuación una lista de las mismas.
+
+# Funcionalidades
+1. Control del juego (Maquina de estados) 
+2. Adquisición de entradas (botones)
+3. Carretera.  
+3.1. Generación de carretera.  
+3.2. Visualización de la carretera.  
+3.3. Cambio de carretera.  
+
+5. Barra de progreso
