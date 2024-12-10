@@ -1,7 +1,7 @@
 Con el objetivo de facilitar la búsqueda de cuales son las funcionalidades del juego y cómo se han implementado se añade a continuación una lista de las mismas.
 
 # Funcionalidades
-1. Control del juego (Maquina de estados) 
+1. [Control del juego (Máquina de estados)](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Maquina-de-estados)  
 2. Adquisición de entradas (botones)
 3. Carretera.  
 3.1. Generación de carretera.  
