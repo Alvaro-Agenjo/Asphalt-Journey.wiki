@@ -20,7 +20,7 @@ Con el objetivo de facilitar la búsqueda de cuales son las funcionalidades del 
 
 ## Funcionalidades
 1. [Control del juego (Máquina de estados)](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Maquina-de-estados)  
-2. IU botones  
+2. [IU botones](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/IU-(Botones))  
 2.1 Adquisición y tratamiento de entradas.  
 2.2 Selector de dificultad/coche.  
 3. Carretera.  
