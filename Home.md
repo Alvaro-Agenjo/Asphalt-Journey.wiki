@@ -11,3 +11,24 @@ Esperamos que disfruteis con nuestro trabajo,
 > - Álvaro Agenjo 
 > - César Alonso 
 > - Manuel Arteche 
+
+
+
+
+Con el objetivo de facilitar la búsqueda de cuales son las funcionalidades del juego y cómo se han implementado se añade a continuación una lista de las mismas.
+
+## Funcionalidades
+1. [Control del juego (Máquina de estados)](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Maquina-de-estados)  
+2. IU botones  
+2.1 Adquisición y tratamiento de entradas.  
+2.2 Selector de dificultad/coche.  
+3. Carretera.  
+3.1. Generación de carretera.(Random)  
+3.2. Visualización de la carretera.(Displays)  
+3.3. Cambio de carretera. (cuenta atrás)  
+4. Coche
+5. [Detector de colisiones](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Detector-de-colisiones)  
+6. [Barra de progreso](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Barra-de-progreso)  
+
+## Anexo
+1. Tipos positive_array e integer_array.  
