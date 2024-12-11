@@ -4,8 +4,8 @@ Con el objetivo de facilitar la búsqueda de cuales son las funcionalidades del 
 1. [Control del juego (Máquina de estados)](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Maquina-de-estados)  
 2. Adquisición de entradas (botones)
 3. Carretera.  
-3.1. Generación de carretera.  
-3.2. Visualización de la carretera.  
-3.3. Cambio de carretera.  
+3.1. Generación de carretera.(Random)  
+3.2. Visualización de la carretera.(Displays)  
+3.3. Cambio de carretera. (cuenta atrás)  
 
 5. [Barra de progreso](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Barra-de-progreso)  
