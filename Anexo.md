@@ -8,19 +8,19 @@ En el anexo se explicarán todos aquellos módulos y añadidos que no representa
 ## Estructra
 La informacion de los botones pasa por dos fases distintas, una primera fase de tratamiento (--> introduzca nombre de la entidad del Sincronizador y flanco sesa) donde se sincronizan y se aplica un "debouncer"; y una segunda donde distintas entidades se encargan de controlar la lógica, que para el caso de los menús de selección, se realizan con la entidad SELECTOR.  
 
-### 1.CLK_MANAGER.  
+### 2.1. CLK_MANAGER.  
  Entidad encargada de gestionar los distintos Strobes para obtener las distintas frecuencias de trabajo. Ha sido generalizada para crear todas las frecuencias necesarias.  
 
 ##### Entradas y salidas.   
     FREQ_CLK: generico, representa la frecuencia del reloj principal. Por defecto tiene un valor de 100_000_000 MHz.  
-    FREQS: generico, vector de positivos que almacena todas las subfrecuencias deseadas almacenados en un vector de positivos 'positive_array'.  
+    FREQS: generico que almacena todas las subfrecuencias deseadas en un vector de positivos 'positive_array'.  
     RESET_N: in Reset, activo a nivel bajo.  
     CLK_MAIN: in Reloj principal del sistema, nivel lógico --> velocidad rápida (100MHz).  
     CLK_SUB: out Strobes generados almacenados en un vector de positivos 'positive_array'.  
 
 ##### Funcionamiento.  
 
-#### 1.1 TIMER. 
+#### 2.1.1 TIMER. 
 Temporizador que se encarga de generar los strobes ___
 
 ##### Entradas y salidas.   
