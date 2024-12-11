@@ -11,4 +11,4 @@ Con el objetivo de facilitar la búsqueda de cuales son las funcionalidades del 
 5. [Barra de progreso](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Barra-de-progreso)  
 
 # Anexo
-    Tipos positive_array e integer_array.  
+1. Tipos positive_array e integer_array.  
