@@ -9,3 +9,6 @@ Con el objetivo de facilitar la búsqueda de cuales son las funcionalidades del 
 3.3. Cambio de carretera. (cuenta atrás)  
 
 5. [Barra de progreso](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Barra-de-progreso)  
+
+# Anexo
+    Tipos positive_array e integer_array.  
