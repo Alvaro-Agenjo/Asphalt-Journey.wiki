@@ -8,7 +8,7 @@ Con el objetivo de facilitar la búsqueda de cuales son las funcionalidades del 
 3.2. Visualización de la carretera.(Displays)  
 3.3. Cambio de carretera. (cuenta atrás)  
 4. Coche
-5. [Detector de colisiones]
+5. [Detector de colisiones](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Detector-de-colisiones)  
 6. [Barra de progreso](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Barra-de-progreso)  
 
 # Anexo
