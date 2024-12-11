@@ -14,7 +14,8 @@ Esperamos que disfruteis con nuestro trabajo,
 
 
 
-
+***
+# Tabla de contenido
 Con el objetivo de facilitar la búsqueda de cuales son las funcionalidades del juego y cómo se han implementado se añade a continuación una lista de las mismas.
 
 ## Funcionalidades
