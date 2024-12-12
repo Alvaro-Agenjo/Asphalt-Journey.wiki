@@ -16,10 +16,11 @@ La informacion de los botones pasa por dos fases distintas, una primera fase de 
     FREQS: generico que almacena todas las subfrecuencias deseadas en un vector de positivos 'positive_array'.  
     RESET_N: in Reset, activo a nivel bajo.  
     CLK_MAIN: in Reloj principal del sistema, nivel lógico --> velocidad rápida (100MHz).  
-    CLK_SUB: out Strobes generados almacenados en un vector de positivos 'positive_array'.  
+    CLK_SUB: out Señal de relojes almacenadas en un vector de positivos 'positive_array'. Incluye la frecuencia principal y las sub frecuencias definidas.  
 
 ##### Funcionamiento.  
  - Utiliza un for generate para crear tantos 'TIMER' como necesite para obtener todas las frecuencias de reloj reducidas.  
+ - Asigna al primer elemento de Strobe la frecuencia original del reloj.  
 
 #### 2.1.1 TIMER. 
 Temporizador que se encarga de generar los strobes. Para ello recibe la frecuencia que se desea obtener y la frecuencia del reloj para realizar el cálculo del valor del periodo.
@@ -34,5 +35,6 @@ Temporizador que se encarga de generar los strobes. Para ello recibe la frecuenc
 ##### Variables internas.  
     count: almacena la cuenta (period * prescaler = period).  
 ##### Funcionamiento 
-  - En caso de activar el reset la salida Strobe se pone a '0'.  
-   - En cada flanco de reloj, el contador se va incrementando en una unidad.  
+  - En caso de activar el reset la salida Strobe y la variable que almacena la cuenta se restablecen a '0' .  
+  - En cada flanco de reloj, el contador se va incrementando en una unidad.
+  - Siempre que se alcance el número de pulsos para cada subfrecuencia se reinicia la cuenta y se activa la salida strobe, en otro caso Strobe esta desactivada.   
