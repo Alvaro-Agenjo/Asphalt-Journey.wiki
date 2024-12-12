@@ -21,7 +21,7 @@ La informacion de los botones pasa por dos fases distintas, una primera fase de 
 ##### Funcionamiento.  
 
 #### 2.1.1 TIMER. 
-Temporizador que se encarga de generar los strobes ___
+Temporizador que se encarga de generar los strobes. Para ello recibe la frecuencia que se desea obtener y la frecuencia del reloj para realizar el cálculo del valor del periodo.
 
 ##### Entradas y salidas.   
     FREQ_D: genérico, Frecuencia deseada.   
