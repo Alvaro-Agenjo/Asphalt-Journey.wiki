@@ -30,7 +30,7 @@ breve descripcion
 #### Funcionamiento 
 
 ## 2. SELECTOR.  
-Es la entidad encargada de gestionar y almacenar el nivel de un campo. Dado que el funcionamiento es casi idéntico tanto al seleccionar dificultad como tipo de coche, hemos decidido implementarlo en una sola entidad.  
+Es la entidad encargada de gestionar y almacenar el nivel de un campo. Dado que el funcionamiento es casi idéntico tanto al seleccionar dificultad como tipo de coche, **fin del juego y pausa**, hemos decidido implementarlo en una sola entidad.  
 
 #### Entradas y salidas.   
     MAX: generic Número máximo de niveles en el campo a seleccionar.  
