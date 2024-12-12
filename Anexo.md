@@ -19,6 +19,7 @@ La informacion de los botones pasa por dos fases distintas, una primera fase de 
     CLK_SUB: out Strobes generados almacenados en un vector de positivos 'positive_array'.  
 
 ##### Funcionamiento.  
+ - Utiliza un for generate para crear tantos 'TIMER' como necesite para obtener todas las frecuencias de reloj reducidas.  
 
 #### 2.1.1 TIMER. 
 Temporizador que se encarga de generar los strobes. Para ello recibe la frecuencia que se desea obtener y la frecuencia del reloj para realizar el cálculo del valor del periodo.
