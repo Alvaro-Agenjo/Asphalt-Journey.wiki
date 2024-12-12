@@ -1,7 +1,10 @@
 En el anexo se explicarán todos aquellos módulos y añadidos que no representan una funcionalidad directa del juego pero aún así son necesarios para su funcionamiento.  
 
-# 1. Tipos 'positive_array' e 'integer_array'. 
-
+# 1. Nuevos Tipos
+Para la realización del proyecto hemos tenido la necesidad de crear nuevos tipos.
+## 1.1 'Positive_array'.  
+## 1.2 'road_tile' y 'road_tile_array'. 
+## 1.3 'vector_array'.  
  
 # 2. Generador de Strobes.  
 
