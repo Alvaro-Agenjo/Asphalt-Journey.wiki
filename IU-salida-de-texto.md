@@ -7,11 +7,11 @@ La IU de salida de texto está dividida en dos (o 3?) entidades; (--> entidad l�
 ## 1. (--> entidad lógica). 
 Decide en función del estado el texto a imprimir.  
 > State_Menu --> "START"?  
-> State_Diff --> "DIFF _
-> State_Scar --> "COCHE _" o "CAR _"
-> State_Pause --> "PAUSA" o "PAUSE"
-> State_nok --> "GAMEOVER" o "PIERDES"
-> State_ok --> "YOU WIN" o "GANAS"
+> State_Diff --> "DIFF _  
+> State_Scar --> "COCHE _" o "CAR _"  
+> State_Pause --> "PAUSA" o "PAUSE"  
+> State_nok --> "GAMEOVER" o "PIERDES"  
+> State_ok --> "YOU WIN" o "GANAS"  
 
 #### Entradas y salidas.   
     TOTAL_LENGTH: generic Número de fases del escenario (varia con la dificultad).
