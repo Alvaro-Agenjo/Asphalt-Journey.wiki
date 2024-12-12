@@ -7,9 +7,10 @@ La máquina de estados tiene un total de _ estados que se utilizan a la hora de 
 2. Selección de dificultad.
 3. Selección del coche.
 4. Juego.
-5. Pausa.
-6. Fin_ok.
-7. Fin_nok.
+5. Pausa.  
+6. Exit.  
+7. Fin_ok.
+8. Fin_nok.
 
 ![Diagrama de estados](https://github.com/user-attachments/assets/771dc2c7-6baf-4a81-af89-50d3acc4e00d)
 
@@ -17,7 +18,9 @@ La máquina de estados tiene un total de _ estados que se utilizan a la hora de 
 *  CLK: in Reloj del sistema, nivel: lógica -> velocidad rápida (100MHz).
 *  DIF_SELECTED: in Señal que indica que se ha seleccionado la dificultad.
 *  CAR_SELECTED: in Señal que indica que se ha seleccionado el vehículo.
-*  PAUSE: in Señal que indica la selección de un estado de stand-by.
+*  J2M: in Señal que indica la transicion desde juego a menú a través de estados de pausa intermedios. (Botón abajo)  
+*  M2J: in Señal que indica la transicion desde menú a juego a través de estados de pausa intermedios. (Botón arriba)  
+*  ANY: representa la pulsación de cualquier botón.  
 *  FIN_OK: in Señal que indica la finalización correcta del juego (Victoria).
 *  FIN_NOK: in Señal que indica la finalización del juego (Derrota).
 *  STATES: in Vector que contiene los estados. Estado activo = '1', Estado inactivo = '0'.
