@@ -24,17 +24,14 @@ La informacion de los botones pasa por dos fases distintas, una primera fase de 
 Temporizador que se encarga de generar los strobes ___
 
 ##### Entradas y salidas.   
- generic (
-        FREQ_D: positive;                       --Frecuencia deseada 
-        FREQ_CLK: positive := 100_000_000       --Frecuencia del reloj
-    );
-    port(
-        RESET_N: in std_logic;                  --Reset asynchronus (active low).
-        CLK: in std_logic;                      --Clock
-        STROBE: out std_logic                   --new frec output.
-    );
-end TIMER;
+    FREQ_D: genérico, Frecuencia deseada.   
+    FREQ_CLK: genérico, Frecuencia del reloj principal.  
+    RESET_N: in Reset asíncrono activo a nivel bajo.  
+    CLK: in Reloj del sistema, nivel lógico --> velocidad alta (100MHz).  
+    STROBE: out CE a la frecuencia deseada.  
 
-##### Variables internas (solo si las tiene).  
-  variable count: natural:=0;
+##### Variables internas.  
+    count: almacena la cuenta (period * prescaler = period).  
 ##### Funcionamiento 
+  - En caso de activar el reset la salida Strobe se pone a '0'.  
+   - En cada flanco de reloj, el contador se va incrementando en una unidad.  
