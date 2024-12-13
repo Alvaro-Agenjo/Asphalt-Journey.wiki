@@ -33,7 +33,7 @@ Con el objetivo de facilitar la búsqueda de cuales son las funcionalidades del 
 7. [Barra de progreso](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Barra-de-progreso).  
 
 ## Anexo.
-1. [1. Nuevos Tipos](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Anexo#1-tipos-positive_array-e-integer_array).  
+1. [Nuevos Tipos](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Anexo#1-tipos-positive_array-e-integer_array).  
 1.1.[Positive_array](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Anexo#11-positive_array).  
 1.2. [road_tile y road_tile_array](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Anexo#12-road_tile-y-road_tile_array).  
 2. [Generador de Strobes](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Anexo#2-generador-de-strobes).  
