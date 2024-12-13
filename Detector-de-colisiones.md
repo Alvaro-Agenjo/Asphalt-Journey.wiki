@@ -18,5 +18,5 @@ La detección de colisión solo tendrá lugar en el momento en el cual cambie la
    - En caso de estar activo el reset, restableceremos a '0' el valor del flag.  
    - En cada flanco de reloj, siempre que el Clock Enable esté activo, se comprueba si en el carril donde está el coche esta fuera de la carretera. Si además se ha recibido el pulso que indica el cambio de escenario, se evalúa la colisión.
 
-En caso de que alguno sea cierto, se activara el flag de FIN_NOK. Cabe destacar que antes de la comprobación de colisión o "fuera de carretera", se comprueba que la posición del coche esté dentro de los límites posibles (carriles del 1 al 7) y en caso de que no lo esté se activa el flag
+En caso de que alguno sea cierto, se activara el flag de `FIN_NOK`. Cabe destacar que antes de la comprobación de colisión o "fuera de carretera", se comprueba que la posición del coche esté dentro de los límites posibles (carriles del 1 al 7) y en caso de que no lo esté se activa el flag
 
