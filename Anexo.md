@@ -8,6 +8,7 @@ Hemos creado un vector de positivos donde almacenar las distintas frecuencias a 
 
 ## 1.2 `road_tile` y `road_tile_array`.  
 Para facilitar el trabajo a la hora de codificar los distintos tipos de carreteras se ha creado un tipo `road_tile` donde se hayan los distintos tipos de carreteras. Este tipo de dato puede tomar los siguientes valores.  
+
     no_road: indica que el jugador está fuera de los límites de la carretera.  
     left_limit: indica el limite izquierdo de la carretera.  
     right_limit: indica el límite derecho de la carretera.  
