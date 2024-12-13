@@ -1,9 +1,15 @@
 En el anexo se explicarán todos aquellos módulos y añadidos que no representan una funcionalidad directa del juego pero aún así son necesarios para su funcionamiento.  
 
 # 1. Nuevos Tipos
-Para la realización del proyecto hemos tenido la necesidad de crear nuevos tipos.
+Hemos tenido la necesidad de crear nuevos tipos de datos e incluirlos en un paquete para su uso en varias entidades del proyecto.  
+
 ## 1.1 'Positive_array'.  
-## 1.2 'road_tile' y 'road_tile_array'. 
+Hemos creado un vector de positivos donde almacenar las distintas frecuencias a generar en el generador de strobes.
+
+## 1.2 'road_tile' y 'road_tile_array'.  
+Para facilitar el trabajo a la hora de codificar los distintos tipos de carreteras se ha creado un tipo 'road_tile' donde se hayan los distintos tipos de carreteras.
+Dado que nuestra carretera tiene siete carriles, también hemos añadido un vector de 1 a 7 para este tipo de dato.
+
 ## 1.3 'vector_array'.  
  
 # 2. Generador de Strobes.  
