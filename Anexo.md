@@ -16,8 +16,6 @@ Para facilitar el trabajo a la hora de codificar los distintos tipos de carreter
     road: indica que está dentro de los límites de la carretera y no hay obstáculo.  
 
 Dado que nuestra carretera tiene siete carriles, también hemos añadido un vector de 1 a 7 para este tipo de dato.  
-
-## 1.3 `vector_array`.  
  
 # 2. Generador de Strobes.  
 
