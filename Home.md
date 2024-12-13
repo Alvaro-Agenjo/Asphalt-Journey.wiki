@@ -34,8 +34,8 @@ Con el objetivo de facilitar la búsqueda de cuales son las funcionalidades del 
 
 ## Anexo.
 1. [1. Nuevos Tipos](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Anexo#1-tipos-positive_array-e-integer_array).  
-1.1.[`Positive_array`](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Anexo#11-positive_array).  
-1.2. [`road_tile` y `road_tile_array`](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Anexo#12-road_tile-y-road_tile_array).  
+1.1.[Positive_array](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Anexo#11-positive_array).  
+1.2. [road_tile y road_tile_array](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Anexo#12-road_tile-y-road_tile_array).  
 2. [Generador de Strobes](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Anexo#2-generador-de-strobes).  
 2.1 [CLK_MANAGER](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Anexo#1clk_manager).  
 2.1.1 [TIMER](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Anexo#11-timer).  
