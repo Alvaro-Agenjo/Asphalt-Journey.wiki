@@ -53,12 +53,12 @@ explicacion general  (corta).
     CLK: in Reloj del sistema, nivel lógico --> velocidad rápida (100MHz).  
     CE: in Habilitación del módulo.  
 
-##### Codificacion 
-    * 0 --> fuera de la carretera.  
-    * 1 --> límite izquierdo.  
-    * 2 --> límite derecho.  
-    * 3 --> obstaculo.  
-    * 4 --> carretera central.  
+##### Tipos de carretera 
+    * fuera de la carretera.  
+    * límite izquierdo.  
+    * límite derecho.  
+    * obstáculo.  
+    * carretera central.  
 
 ##### Variables internas  
     ______________________________
