@@ -1,7 +1,7 @@
 En el anexo se explicarán todos aquellos módulos y añadidos que no representan una funcionalidad directa del juego pero aún así son necesarios para su funcionamiento.  
 
 # 1. Nuevos Tipos
-Hemos tenido la necesidad de crear nuevos tipos de datos e incluirlos en un paquete para su uso en varias entidades del proyecto.  
+Hemos tenido la necesidad de definir nuevos tipos para almacenar las distintas frecuencias de reloj deseadas y para los distintos tipos de carriles en la carretera. Estos tipos se han añadido en un paquete 'MyPackage'.  
 
 ## 1.1 'Positive_array'.  
 Hemos creado un vector de positivos donde almacenar las distintas frecuencias a generar en el generador de strobes.
