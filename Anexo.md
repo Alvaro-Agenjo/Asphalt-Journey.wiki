@@ -3,10 +3,10 @@ En el anexo se explicarán todos aquellos módulos y añadidos que no representa
 # 1. Nuevos Tipos
 Hemos tenido la necesidad de definir nuevos tipos para almacenar las distintas frecuencias de reloj deseadas y para los distintos tipos de carriles en la carretera. Estos tipos se han añadido en un paquete `MyPackage`.  
 
-## 1.1 `Positive_array`.  
+## 1.1 Positive_array.  
 Hemos creado un vector de positivos donde almacenar las distintas frecuencias a generar en el generador de strobes.
 
-## 1.2 `road_tile` y `road_tile_array`.  
+## 1.2 road_tile y road_tile_array.  
 Para facilitar el trabajo a la hora de codificar los distintos tipos de carreteras se ha creado un tipo `road_tile` donde se hayan los distintos tipos de carreteras. Este tipo de dato puede tomar los siguientes valores.  
 
     no_road: indica que el jugador está fuera de los límites de la carretera.  
