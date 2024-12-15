@@ -13,7 +13,8 @@ Esta entidad tiene tres funciones, modificar la posición del coche a través de
 #### Conexiones 
 
 ### 1.1 Cooldown. 
-Es la que gestiona la activación de la habilidad 
+Es la que gestiona la activación de la habilidad. Para ello utiliza variables tipo time para calcular si se ha pasado el tiempo de recarga de habilidad.  
+
 #### Entradas y salidas.   
 
 #### Variables internas (solo si las tiene).  
@@ -21,7 +22,7 @@ Es la que gestiona la activación de la habilidad
 #### Funcionamiento 
 
 ### 1.2 SELECTOR. 
-breve descripcion
+Se trata del ’SELECTOR’ utilizado en los menús de selección. Como valor máximo se introduce el número de carriles (7).
 
 #### Entradas y salidas.   
 
