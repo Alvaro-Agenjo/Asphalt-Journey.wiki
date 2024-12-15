@@ -15,7 +15,10 @@ Para facilitar el trabajo a la hora de codificar los distintos tipos de carreter
     obstacle: indica la existencia de un obstáculo en la carretera.  
     road: indica que está dentro de los límites de la carretera y no hay obstáculo.  
 
-Dado que nuestra carretera tiene siete carriles, también hemos añadido un vector de 1 a 7 para este tipo de dato.  
+Dado que nuestra carretera tiene siete carriles, también hemos añadido un vector de 1 a 7 para este tipo de dato. 
+
+## 1.3 char_array
+Para escribir el texto a imprimir en los BCDs se crea un vector de caracteres para facilitar la tarea
  
 # 2. Generador de Strobes.  
 
