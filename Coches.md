@@ -13,8 +13,7 @@ Esta entidad tiene tres funciones, modificar la posición del coche a través de
 #### Conexiones 
 
 ### 1.1 Cooldown. 
-breve descripcion
-
+Es la que gestiona la activación de la habilidad 
 #### Entradas y salidas.   
 
 #### Variables internas (solo si las tiene).  
