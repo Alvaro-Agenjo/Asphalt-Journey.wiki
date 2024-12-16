@@ -11,7 +11,9 @@ Para facilitar el trabajo a la hora de codificar los distintos tipos de carreter
 
     no_road: indica que el jugador está fuera de los límites de la carretera.  
     left_limit: indica el limite izquierdo de la carretera.  
+    left_limit_obstacle: indica el limite izquierdo de la carretera con obstáculo.  
     right_limit: indica el límite derecho de la carretera.  
+    right_limit_obstacle: indica el limite derecho de la carretera con obstáculo.  
     obstacle: indica la existencia de un obstáculo en la carretera.  
     road: indica que está dentro de los límites de la carretera y no hay obstáculo.  
 
