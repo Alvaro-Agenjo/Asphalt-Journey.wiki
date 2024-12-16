@@ -57,10 +57,4 @@ Es la que gestiona la activación de la habilidad. Para ello utiliza variables t
         - Si se ha superado el tiempo de espera se restablece el flag `espera` a '0'.  
  
 ### 1.2 SELECTOR. 
-Se trata del `SELECTOR` utilizado en los menús de selección. Como valor máximo se introduce el número de carriles (7).
-
-#### Entradas y salidas.   
-
-#### Variables internas (solo si las tiene).  
- 
-#### Funcionamiento 
+Se trata del `SELECTOR` utilizado en los menús de selección. Como valor máximo se introduce el número de carriles (7) y se utilizan los botones izquierdo y derecho para cambiar la posición.
