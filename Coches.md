@@ -9,20 +9,22 @@ Esta entidad tiene tres funciones, modificar la posición del coche a través de
 #### Entradas y salidas.   
 
     COOLDOWN_TIME: genérico, tiempo de enfriamiento de habilidad.  
-    RESET_N: in std_logic;              --Reset asincrono, activo a nivel bajo
-    CLK: in std_logic;                  --Reloj del sistema
-    CE: in std_logic;                   --CE (Habilitación del módulo)
-    LEFT: in std_logic;                 --Boton izquierdo tratado
-    RIGHT: in std_logic;                --Boton derecho tratado
-    CENTER: in std_logic;               --Boton central tratado 
-    CAR: in positive := 1;              --Tipo de coche
-    CAR_POS: out positive;              --Posicion actual del coche
-    HAB_RACE: out std_logic := '0';     --Flag que indica que se ha activado la habilidad del coche tipo 1
-    HAB_TANK: out std_logic := '0'      --Flag que indica que se ha activado la habilidad del coche tipo 2  
+    RESET_N: in Reset asincrono, activo a nivel bajo
+    CLK: in Reloj del sistema
+    CE: in Habilitación del módulo
+    LEFT: in Boton izquierdo tratado
+    RIGHT: in Boton derecho tratado
+    CENTER: in Boton central tratado 
+    CAR: in Tipo de coche en formato positivo
+    CAR_POS: out Posicion actual del coche
+    HAB_RACE: out Flag que indica que se ha activado la habilidad del coche tipo 1
+    HAB_TANK: out Flag que indica que se ha activado la habilidad del coche tipo 2  
+
+#### Variables internas (solo si las tiene).  
+ Tiene una señal interna, ´s_hability_flag´, que comunica si se ha activado la habilidad.  
 
 #### Funcionamiento (notificación de habilidad activa).  
-
-#### Conexiones 
+- En cada flanco de subida de reloj, si el módulo está habilitado comprueba la señal ´s_hability_flag´ y en caso de que esté activa, pone a '1' la salida de habilidad correspondiente al tipo de coche.  
 
 ### 1.1 Cooldown. 
 Es la que gestiona la activación de la habilidad. Para ello utiliza variables tipo time para calcular si se ha pasado el tiempo de recarga de habilidad.  
