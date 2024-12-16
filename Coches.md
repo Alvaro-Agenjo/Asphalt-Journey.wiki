@@ -30,11 +30,29 @@ Esta entidad tiene tres funciones, modificar la posición del coche a través de
 Es la que gestiona la activación de la habilidad. Para ello utiliza variables tipo time para calcular si se ha pasado el tiempo de recarga de habilidad.  
 
 #### Entradas y salidas.   
+    WAIT_TIME: generico, tiempo de enfriamiento de la habilidad.  
+    RESET_N: in Reset asincrono, activo a nivel bajo.   
+    CLK: in Reloj del sistema, nivel lógico --> velocidad alta (100MHz).  
+    CE: in Habilitación de módulo.  
+    CENTER: in Boton central tratado.  
+    HABILITY_FLAG: out Flag que indica la activación de la habilidad.  
 
-#### Variables internas (solo si las tiene).  
- 
+#### Señales internas.  
+ - hability: señal que sirve para actualizar la salida ´HABILITY_FLAG´.  
+
+#### Variables internas.  
+ - base_t: tiempo en el que se pulsó el botón por primera vez.  
+ - actual_t: tiempo actual.  
+ - espera: flag que indica si estamos en el tiempo de enfriamiento. (Si se ha activado o no la habilidad).  
 #### Funcionamiento 
-
+- En caso de reset el flag de espera se activa a 1 (se debe esperar a que pase el cooldown).  
+- En cada flanco de subida de reloj:
+    - Si el módulo está desactivado, se actualiza ´base_t´ para ajustar el primer cooldown.  
+    - En caso de que el módulo esté activo:  
+        - Se resetea la señal ´hability´ y se actializa el tiempo actual.  
+        - Se comprueba la señal del boton y en caso de que esté pulsado por primera vez (espera = '0') actualiza el flag ´espera´ y el tiempo ´base_t´. Además activa la señal ´hability´ para indicar que se ha activado la habilidad.
+        - Si se ha superado el tiempo de espera se restablece el flag ´espera´ a '0'.  
+ 
 ### 1.2 SELECTOR. 
 Se trata del ’SELECTOR’ utilizado en los menús de selección. Como valor máximo se introduce el número de carriles (7).
 
