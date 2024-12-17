@@ -58,9 +58,33 @@ Es la que gestiona la activación de la habilidad. Para ello utiliza variables t
 
 ### 1.2 SELECTOR. 
 Se trata del `SELECTOR` utilizado en los menús de selección. Como valor máximo se introduce el número de carriles (7) y se utilizan los botones izquierdo y derecho para cambiar la posición.
+***
 
 # Habilidades
+En el juego los coches pueden activar habilidades para ayudar a superar el nivel. La habilidad se activa mediante el boton central y tiene un tiempo de enfriamiento. Actualmente existen dos tipos de coches cada uno con una habilidad única:  
 
 ## Coche de carreras
+Aumenta el tiempo restante hasta el cambio de carretera, se consigue a través de la precarga del contador `Cuenta atras (manu)`.
 
 ## Tanque
+Es capaz de destruir el obstáculo frente a él. Utiliza una nueva entidad `TANK_HAB` que realiza la "Destrucción" del obstáculo.  
+
+#### Entradas y salidas.   
+    CLK: in Reloj del sistema, nivel lógico --> velocidad alta (100MHz).  
+    CE: in Habilitación de módulo.  
+    TANK_POS: in Posición del vehículo.
+    HAB_TANK: in Señal que indica la activación de habilidad
+    RAW_ROAD_AC: in Carretera antes de habilidad
+    ROAD_AC: out Carretera tras la habilidad
+#### Señales internas.  
+ - new_road: señal con la que se trabaja antes de que actualice la salida `ROAD_AC`.  
+
+#### Funcionamiento 
+- En caso de reset el flag de espera se activa a 1 (se debe esperar a que pase el cooldown).  
+- En cada flanco de subida de reloj:
+    - Si el módulo está desactivado, se actualiza `base_t` para ajustar el primer cooldown.  
+    - En caso de que el módulo esté activo:  
+        - Se resetea la señal `hability` y se actializa el tiempo actual.  
+        - Se comprueba la señal del boton y en caso de que esté pulsado por primera vez (espera = '0') actualiza el flag `espera` y el tiempo `base_t`. Además activa la señal `hability` para indicar que se ha activado la habilidad.
+        - Si se ha superado el tiempo de espera se restablece el flag `espera` a '0'.  
+
