@@ -59,7 +59,7 @@ Es la que gestiona la activación de la habilidad. Para ello utiliza variables t
 ### 1.2 SELECTOR. 
 Se trata del `SELECTOR` utilizado en los menús de selección. Como valor máximo se introduce el número de carriles (7) y se utilizan los botones izquierdo y derecho para cambiar la posición.
 
-#Habilidades
+# Habilidades
 
 ## Coche de carreras
 
