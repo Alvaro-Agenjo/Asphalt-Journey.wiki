@@ -55,6 +55,12 @@ Es la que gestiona la activación de la habilidad. Para ello utiliza variables t
         - Se resetea la señal `hability` y se actializa el tiempo actual.  
         - Se comprueba la señal del boton y en caso de que esté pulsado por primera vez (espera = '0') actualiza el flag `espera` y el tiempo `base_t`. Además activa la señal `hability` para indicar que se ha activado la habilidad.
         - Si se ha superado el tiempo de espera se restablece el flag `espera` a '0'.  
- 
+
 ### 1.2 SELECTOR. 
 Se trata del `SELECTOR` utilizado en los menús de selección. Como valor máximo se introduce el número de carriles (7) y se utilizan los botones izquierdo y derecho para cambiar la posición.
+
+#Habilidades
+
+## Coche de carreras
+
+## Tanque
