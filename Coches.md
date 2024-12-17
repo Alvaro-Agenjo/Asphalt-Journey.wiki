@@ -80,11 +80,6 @@ Es capaz de destruir el obstáculo frente a él. Utiliza una nueva entidad `TANK
  - new_road: señal con la que se trabaja antes de que actualice la salida `ROAD_AC`.  
 
 #### Funcionamiento 
-- En caso de reset el flag de espera se activa a 1 (se debe esperar a que pase el cooldown).  
-- En cada flanco de subida de reloj:
-    - Si el módulo está desactivado, se actualiza `base_t` para ajustar el primer cooldown.  
-    - En caso de que el módulo esté activo:  
-        - Se resetea la señal `hability` y se actializa el tiempo actual.  
-        - Se comprueba la señal del boton y en caso de que esté pulsado por primera vez (espera = '0') actualiza el flag `espera` y el tiempo `base_t`. Además activa la señal `hability` para indicar que se ha activado la habilidad.
-        - Si se ha superado el tiempo de espera se restablece el flag `espera` a '0'.  
-
+- Siempre que el módulo está habilitado, se comprueba si en el flanco de subida del reloj se ha activado la habilidad del tanque,
+    - Si está activado comprueba el tipo de carretera y destruye el obstáculo si existe.
+    - En caso de que no esté activado, o no haya obstáculo la carretera permanece inalterada.
