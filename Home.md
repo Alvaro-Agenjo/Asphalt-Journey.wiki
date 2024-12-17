@@ -29,9 +29,9 @@ Con el objetivo de facilitar la búsqueda de cuales son las funcionalidades del 
 4.2. Visualización de la carretera.(Displays)  
 4.3. Cambio de carretera. (cuenta atrás)  
 5. [Coche](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Coches).  
-5.1 [Detección de habilidad](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Coches#1car_ctrl).    
-5.2 [Gestión de habilidad]().  
-5.3 [Movimiento](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Coches#12-selector).  
+5.1 [Detección de habilidad](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Coches#1car_ctrl).  
+5.2 [Movimiento](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Coches#12-selector).    
+5.3 [Gestión de habilidad](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Coches#habilidades).  
 6. [Detector de colisiones](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Detector-de-colisiones).  
 7. [Barra de progreso](https://github.com/Alvaro-Agenjo/Asphalt-Journey/wiki/Barra-de-progreso).  
 
