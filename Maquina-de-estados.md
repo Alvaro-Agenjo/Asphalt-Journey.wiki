@@ -18,8 +18,8 @@ La máquina de estados tiene un total de _ estados que se utilizan a la hora de 
 *  CLK: in Reloj del sistema, nivel: lógica -> velocidad rápida (100MHz).
 *  DIF_SELECTED: in Señal que indica que se ha seleccionado la dificultad.
 *  CAR_SELECTED: in Señal que indica que se ha seleccionado el vehículo.
-*  J2M: in Señal que indica la transicion desde juego a menú a través de estados de pausa intermedios. (Botón abajo)  
-*  M2J: in Señal que indica la transicion desde menú a juego a través de estados de pausa intermedios. (Botón arriba)  
+*  JUEGO2MENU: in Señal que indica la transicion desde juego a menú a través de estados de pausa intermedios. (Botón abajo)  
+*  MENU2JUEGO: in Señal que indica la transicion desde menú a juego a través de estados de pausa intermedios. (Botón arriba)  
 *  ANY: representa la pulsación de cualquier botón.  
 *  FIN_OK: in Señal que indica la finalización correcta del juego (Victoria).
 *  FIN_NOK: in Señal que indica la finalización del juego (Derrota).
