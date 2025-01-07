@@ -1,5 +1,5 @@
 # IU (botones)
-A excepción de la pausa del juego que se realiza mediante un interruptor, los botones son la manera de comunicar al usuario con la FPGA. Los botones se utilizan a la hora de seleccionar la dificultad, el tipo de coche y son la manera de mover el coche.  
+Los botones son la manera de comunicar al usuario con la FPGA. Los botones se utilizan a la hora de seleccionar la dificultad, el tipo de coche y son la manera de mover el coche. Además se utilizán en la máquina de estados para hacer alguna de las transiciones de estado.  
 
 
 # Estructra
